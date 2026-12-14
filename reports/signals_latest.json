@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-12T02:46:23.166324+05:30",
+  "generated_at": "2026-12-15T02:56:17.496478+05:30",
   "disclaimer": "EDUCATIONAL DECISION-SUPPORT ONLY - NOT FINANCIAL ADVICE. Signals are generated from delayed/free data and can be wrong. You are responsible for every trade. Never risk money you can't afford to lose.",
   "signals": [
     {
       "symbol": "HAL",
       "direction": "LONG",
-      "score": 69.03333333333333,
-      "sentiment": 0.6666666666666666,
+      "score": 68.21111111111111,
+      "sentiment": 0.7222222222222222,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+10.6%)",
-        "Volume surge (>1.5x avg)",
+        "Strong 20d momentum (+13.2%)",
         "RSI 70 (momentum zone)",
-        "ADX 30 (strong trend)",
+        "ADX 31 (strong trend)",
         "Within 5% of 52-week high",
-        "Aligned with market regime"
+        "Aligned with market regime",
+        "Top relative strength (universe)"
       ],
       "plan": {
         "symbol": "HAL",
         "direction": "LONG",
-        "entry": 5475.0,
-        "stop_loss": 5201.25,
-        "target1": 5967.75,
-        "target2": 6433.12,
+        "entry": 5484.5,
+        "stop_loss": 5211.85,
+        "target1": 5975.27,
+        "target2": 6438.77,
         "quantity": 3,
-        "risk_per_share": 273.75,
-        "rupees_at_risk": 821.25,
-        "notional": 16425.0,
+        "risk_per_share": 272.65,
+        "rupees_at_risk": 817.95,
+        "notional": 16453.5,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 366790.0,
+        "market_cap": 367191.0,
         "pe": 38.8,
         "roe": 24.0
       }
@@ -39,11 +39,11 @@
     {
       "symbol": "ANGELONE",
       "direction": "LONG",
-      "score": 66.98888888888888,
+      "score": 66.48888888888888,
       "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+14.2%)",
+        "Strong 20d momentum (+13.7%)",
         "RSI 68 (momentum zone)",
         "ADX 49 (strong trend)",
         "Within 5% of 52-week high",
@@ -53,32 +53,32 @@
       "plan": {
         "symbol": "ANGELONE",
         "direction": "LONG",
-        "entry": 386.5,
-        "stop_loss": 367.18,
-        "target1": 421.28,
-        "target2": 454.14,
+        "entry": 387.7,
+        "stop_loss": 368.32,
+        "target1": 422.59,
+        "target2": 455.55,
         "quantity": 51,
-        "risk_per_share": 19.32,
-        "rupees_at_risk": 985.57,
-        "notional": 19711.5,
+        "risk_per_share": 19.39,
+        "rupees_at_risk": 988.64,
+        "notional": 19772.7,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 35488.0,
-        "pe": 27.5,
+        "market_cap": 37163.0,
+        "pe": 28.8,
         "roe": 17.3
       }
     },
     {
       "symbol": "LAURUSLABS",
       "direction": "LONG",
-      "score": 64.93333333333334,
-      "sentiment": 0.16666666666666666,
+      "score": 66.28888888888889,
+      "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+12.8%)",
-        "RSI 71 (momentum zone)",
+        "Strong 20d momentum (+13.5%)",
+        "RSI 69 (momentum zone)",
         "ADX 28 (strong trend)",
         "Within 5% of 52-week high",
         "Aligned with market regime",
@@ -87,99 +87,201 @@
       "plan": {
         "symbol": "LAURUSLABS",
         "direction": "LONG",
-        "entry": 2740.0,
-        "stop_loss": 2603.0,
-        "target1": 2986.6,
-        "target2": 3219.5,
+        "entry": 2724.0,
+        "stop_loss": 2587.8,
+        "target1": 2969.16,
+        "target2": 3200.7,
         "quantity": 7,
-        "risk_per_share": 137.0,
-        "rupees_at_risk": 959.0,
-        "notional": 19180.0,
+        "risk_per_share": 136.2,
+        "rupees_at_risk": 953.4,
+        "notional": 19068.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 147181.0,
-        "pe": 141.0,
+        "market_cap": 149937.0,
+        "pe": 143.0,
         "roe": 15.2
       }
     },
     {
-      "symbol": "GESHIP",
+      "symbol": "MARICO",
       "direction": "LONG",
-      "score": 57.611111111111114,
-      "sentiment": 0.2222222222222222,
+      "score": 55.94444444444444,
+      "sentiment": 0.3888888888888889,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+13.1%)",
-        "ADX 33 (strong trend)",
-        "Consistent move (14/20 up days)",
-        "Aligned with market regime",
-        "Top relative strength (universe)"
+        "20-day breakout (new high)",
+        "RSI 64 (momentum zone)",
+        "ADX 41 (strong trend)",
+        "Within 5% of 52-week high",
+        "Bearish divergence - new high, weaker momentum",
+        "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "GESHIP",
+        "symbol": "MARICO",
         "direction": "LONG",
-        "entry": 1624.0,
-        "stop_loss": 1542.8,
-        "target1": 1770.16,
-        "target2": 1908.2,
-        "quantity": 12,
-        "risk_per_share": 81.2,
-        "rupees_at_risk": 974.4,
-        "notional": 19488.0,
+        "entry": 952.8,
+        "stop_loss": 915.96,
+        "target1": 1019.12,
+        "target2": 1081.75,
+        "quantity": 27,
+        "risk_per_share": 36.84,
+        "rupees_at_risk": 994.76,
+        "notional": 25725.6,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 22599.0,
-        "pe": 6.12,
-        "roe": 14.0
+        "market_cap": 122228.0,
+        "pe": 63.4,
+        "roe": 37.0
       }
     },
     {
       "symbol": "DIVISLAB",
       "direction": "LONG",
-      "score": 54.1,
+      "score": 55.8,
       "sentiment": 0.0,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+12.0%)",
+        "Strong 20d momentum (+10.8%)",
         "RSI 75 (momentum zone)",
-        "ADX 57 (strong trend)",
+        "ADX 56 (strong trend)",
         "Within 5% of 52-week high",
-        "Overbought RSI 75 - up-move stretched",
         "Aligned with market regime"
       ],
       "plan": {
         "symbol": "DIVISLAB",
         "direction": "LONG",
-        "entry": 12733.0,
-        "stop_loss": 12126.23,
-        "target1": 13825.19,
-        "target2": 14856.71,
+        "entry": 12721.0,
+        "stop_loss": 12084.95,
+        "target1": 13865.89,
+        "target2": 14947.17,
         "quantity": 1,
-        "risk_per_share": 606.77,
-        "rupees_at_risk": 606.77,
-        "notional": 12733.0,
+        "risk_per_share": 636.05,
+        "rupees_at_risk": 636.05,
+        "notional": 12721.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 337703.0,
-        "pe": 98.2,
+        "market_cap": 342322.0,
+        "pe": 99.5,
         "roe": 16.8
+      }
+    },
+    {
+      "symbol": "CIPLA",
+      "direction": "LONG",
+      "score": 55.333333333333336,
+      "sentiment": 0.6666666666666666,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "RSI 68 (momentum zone)",
+        "ADX 38 (strong trend)",
+        "Consistent move (13/20 up days)",
+        "Within 5% of 52-week high",
+        "Aligned with market regime"
+      ],
+      "plan": {
+        "symbol": "CIPLA",
+        "direction": "LONG",
+        "entry": 1496.0,
+        "stop_loss": 1437.35,
+        "target1": 1601.57,
+        "target2": 1701.28,
+        "quantity": 17,
+        "risk_per_share": 58.65,
+        "rupees_at_risk": 997.07,
+        "notional": 25432.0,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 121870.0,
+        "pe": 42.7,
+        "roe": 10.4
+      }
+    },
+    {
+      "symbol": "AXISBANK",
+      "direction": "LONG",
+      "score": 55.111111111111114,
+      "sentiment": 0.2222222222222222,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "20-day breakout (new high)",
+        "RSI 67 (momentum zone)",
+        "ADX 51 (strong trend)",
+        "Within 5% of 52-week high",
+        "Bearish divergence - new high, weaker momentum",
+        "Aligned with market regime"
+      ],
+      "plan": {
+        "symbol": "AXISBANK",
+        "direction": "LONG",
+        "entry": 1467.5,
+        "stop_loss": 1399.15,
+        "target1": 1590.52,
+        "target2": 1706.71,
+        "quantity": 14,
+        "risk_per_share": 68.35,
+        "rupees_at_risk": 956.83,
+        "notional": 20545.0,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 455835.0,
+        "pe": 16.5,
+        "roe": 12.7
+      }
+    },
+    {
+      "symbol": "BANKBARODA",
+      "direction": "LONG",
+      "score": 54.53333333333334,
+      "sentiment": 0.16666666666666666,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "20-day breakout (new high)",
+        "RSI 75 (momentum zone)",
+        "ADX 42 (strong trend)",
+        "Consistent move (13/20 up days)",
+        "Outside upper Bollinger band - overbought",
+        "Bearish divergence - new high, weaker momentum",
+        "Aligned with market regime"
+      ],
+      "plan": {
+        "symbol": "BANKBARODA",
+        "direction": "LONG",
+        "entry": 300.75,
+        "stop_loss": 285.78,
+        "target1": 327.7,
+        "target2": 353.15,
+        "quantity": 66,
+        "risk_per_share": 14.97,
+        "rupees_at_risk": 988.08,
+        "notional": 19849.5,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 152297.0,
+        "pe": 6.77,
+        "roe": 13.8
       }
     },
     {
       "symbol": "ZYDUSLIFE",
       "direction": "LONG",
-      "score": 52.32222222222222,
-      "sentiment": 0.4444444444444444,
+      "score": 52.666666666666664,
+      "sentiment": 0.3333333333333333,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
         "20-day breakout (new high)",
-        "RSI 63 (momentum zone)",
+        "RSI 64 (momentum zone)",
         "Within 5% of 52-week high",
         "Outside upper Bollinger band - overbought",
         "Aligned with market regime"
@@ -187,152 +289,53 @@
       "plan": {
         "symbol": "ZYDUSLIFE",
         "direction": "LONG",
-        "entry": 1249.0,
-        "stop_loss": 1186.55,
-        "target1": 1361.41,
-        "target2": 1467.58,
+        "entry": 1254.9,
+        "stop_loss": 1193.94,
+        "target1": 1364.63,
+        "target2": 1468.26,
         "quantity": 16,
-        "risk_per_share": 62.45,
-        "rupees_at_risk": 999.2,
-        "notional": 19984.0,
+        "risk_per_share": 60.96,
+        "rupees_at_risk": 975.35,
+        "notional": 20078.4,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 125177.0,
+        "market_cap": 125147.0,
         "pe": 39.1,
         "roe": 16.5
       }
     },
     {
-      "symbol": "HCLTECH",
+      "symbol": "PIDILITIND",
       "direction": "LONG",
-      "score": 50.08888888888889,
-      "sentiment": 0.2777777777777778,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+11.6%)",
-        "RSI 65 (momentum zone)",
-        "ADX 25 (strong trend)",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "HCLTECH",
-        "direction": "LONG",
-        "entry": 1556.5,
-        "stop_loss": 1478.67,
-        "target1": 1696.59,
-        "target2": 1828.89,
-        "quantity": 12,
-        "risk_per_share": 77.83,
-        "rupees_at_risk": 933.9,
-        "notional": 18678.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 416846.0,
-        "pe": 21.0,
-        "roe": 40.6
-      }
-    },
-    {
-      "symbol": "COFORGE",
-      "direction": "LONG",
-      "score": 49.288888888888884,
-      "sentiment": 0.2777777777777778,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+10.8%)",
-        "RSI 65 (momentum zone)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "COFORGE",
-        "direction": "LONG",
-        "entry": 2235.0,
-        "stop_loss": 2123.25,
-        "target1": 2436.15,
-        "target2": 2626.12,
-        "quantity": 8,
-        "risk_per_share": 111.75,
-        "rupees_at_risk": 894.0,
-        "notional": 17880.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 100542.0,
-        "pe": 81.2,
-        "roe": 19.0
-      }
-    },
-    {
-      "symbol": "TATASTEEL",
-      "direction": "SHORT",
-      "score": 48.24444444444444,
+      "score": 52.55555555555556,
       "sentiment": 0.1111111111111111,
       "reasons": [
-        "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-14.3%)",
-        "RSI 39 (weak)",
-        "ADX 29 (strong trend)",
-        "Consistent weakness (13/20 down days)",
-        "Within 5% of 52-week low",
-        "Counter-trend vs market (needs extra conviction; -25 score)",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "TATASTEEL",
-        "direction": "SHORT",
-        "entry": 162.16,
-        "stop_loss": 170.27,
-        "target1": 147.57,
-        "target2": 133.78,
-        "quantity": 123,
-        "risk_per_share": 8.11,
-        "rupees_at_risk": 997.28,
-        "notional": 19945.68,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 201359.0,
-        "pe": 10.8,
-        "roe": 12.9
-      }
-    },
-    {
-      "symbol": "CIPLA",
-      "direction": "LONG",
-      "score": 46.5,
-      "sentiment": 0.5,
-      "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 67 (momentum zone)",
-        "ADX 37 (strong trend)",
+        "20-day breakout (new high)",
+        "RSI 62 (momentum zone)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "CIPLA",
+        "symbol": "PIDILITIND",
         "direction": "LONG",
-        "entry": 1492.0,
-        "stop_loss": 1432.99,
-        "target1": 1598.22,
-        "target2": 1698.53,
-        "quantity": 16,
-        "risk_per_share": 59.01,
-        "rupees_at_risk": 944.14,
-        "notional": 23872.0,
+        "entry": 1638.0,
+        "stop_loss": 1557.98,
+        "target1": 1782.04,
+        "target2": 1918.09,
+        "quantity": 12,
+        "risk_per_share": 80.02,
+        "rupees_at_risk": 960.29,
+        "notional": 19656.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 120861.0,
-        "pe": 42.3,
-        "roe": 10.4
+        "market_cap": 167522.0,
+        "pe": 63.7,
+        "roe": 23.5
       }
     }
   ]
