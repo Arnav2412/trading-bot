@@ -1,122 +1,56 @@
 {
-  "generated_at": "2026-12-16T06:08:52.021511+05:30",
+  "generated_at": "2026-12-16T21:04:28.653880+05:30",
   "disclaimer": "EDUCATIONAL DECISION-SUPPORT ONLY - NOT FINANCIAL ADVICE. Signals are generated from delayed/free data and can be wrong. You are responsible for every trade. Never risk money you can't afford to lose.",
   "signals": [
     {
-      "symbol": "ANGELONE",
-      "direction": "LONG",
-      "score": 95.66666666666667,
-      "sentiment": 0.3333333333333333,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+16.3%)",
-        "20-day breakout (new high)",
-        "Volume surge (>1.5x avg)",
-        "RSI 75 (momentum zone)",
-        "ADX 49 (strong trend)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "ANGELONE",
-        "direction": "LONG",
-        "entry": 406.0,
-        "stop_loss": 385.7,
-        "target1": 442.54,
-        "target2": 477.05,
-        "quantity": 49,
-        "risk_per_share": 20.3,
-        "rupees_at_risk": 994.7,
-        "notional": 19894.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 36797.0,
-        "pe": 28.5,
-        "roe": 17.3
-      }
-    },
-    {
-      "symbol": "COFORGE",
-      "direction": "LONG",
-      "score": 75.94444444444444,
-      "sentiment": 0.3888888888888889,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+12.7%)",
-        "20-day breakout (new high)",
-        "RSI 68 (momentum zone)",
-        "Consistent move (13/20 up days)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "COFORGE",
-        "direction": "LONG",
-        "entry": 2286.5,
-        "stop_loss": 2172.18,
-        "target1": 2492.28,
-        "target2": 2686.64,
-        "quantity": 8,
-        "risk_per_share": 114.33,
-        "rupees_at_risk": 914.6,
-        "notional": 18292.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 101317.0,
-        "pe": 81.8,
-        "roe": 19.0
-      }
-    },
-    {
       "symbol": "SUNPHARMA",
       "direction": "LONG",
-      "score": 69.62222222222223,
-      "sentiment": 0.4444444444444444,
+      "score": 85.67777777777778,
+      "sentiment": 0.5555555555555556,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
+        "Strong 20d momentum (+11.5%)",
         "20-day breakout (new high)",
         "Volume surge (>1.5x avg)",
-        "RSI 66 (momentum zone)",
-        "ADX 35 (strong trend)",
+        "RSI 74 (momentum zone)",
+        "ADX 39 (strong trend)",
+        "Consistent move (13/20 up days)",
         "Within 5% of 52-week high",
+        "Price 3.3 ATR above its mean - extended",
         "Outside upper Bollinger band - overbought",
         "Aligned with market regime"
       ],
       "plan": {
         "symbol": "SUNPHARMA",
         "direction": "LONG",
-        "entry": 1991.0,
-        "stop_loss": 1906.09,
-        "target1": 2143.84,
-        "target2": 2288.19,
-        "quantity": 11,
-        "risk_per_share": 84.91,
-        "rupees_at_risk": 934.02,
-        "notional": 21901.0,
+        "entry": 2084.3,
+        "stop_loss": 1992.75,
+        "target1": 2249.1,
+        "target2": 2404.74,
+        "quantity": 10,
+        "risk_per_share": 91.55,
+        "rupees_at_risk": 915.53,
+        "notional": 20843.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 490088.0,
-        "pe": 140.0,
+        "market_cap": 500093.0,
+        "pe": 143.0,
         "roe": 12.7
       }
     },
     {
       "symbol": "HAL",
       "direction": "LONG",
-      "score": 69.48888888888888,
-      "sentiment": 0.7777777777777778,
+      "score": 79.21111111111111,
+      "sentiment": 0.7222222222222222,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+14.2%)",
-        "RSI 71 (momentum zone)",
-        "ADX 33 (strong trend)",
+        "Strong 20d momentum (+16.0%)",
+        "RSI 69 (momentum zone)",
+        "ADX 35 (strong trend)",
+        "Consistent move (13/20 up days)",
         "Within 5% of 52-week high",
         "Aligned with market regime",
         "Top relative strength (universe)"
@@ -124,159 +58,197 @@
       "plan": {
         "symbol": "HAL",
         "direction": "LONG",
-        "entry": 5490.5,
-        "stop_loss": 5222.61,
-        "target1": 5972.7,
-        "target2": 6428.11,
+        "entry": 5485.0,
+        "stop_loss": 5226.26,
+        "target1": 5950.73,
+        "target2": 6390.59,
         "quantity": 3,
-        "risk_per_share": 267.89,
-        "rupees_at_risk": 803.66,
-        "notional": 16471.5,
+        "risk_per_share": 258.74,
+        "rupees_at_risk": 776.22,
+        "notional": 16455.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 368462.0,
-        "pe": 39.0,
+        "market_cap": 366823.0,
+        "pe": 38.8,
         "roe": 24.0
       }
     },
     {
-      "symbol": "APOLLOHOSP",
+      "symbol": "TORNTPHARM",
       "direction": "LONG",
-      "score": 67.74444444444444,
-      "sentiment": 0.3888888888888889,
+      "score": 75.58888888888889,
+      "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+10.7%)",
+        "Strong 20d momentum (+11.0%)",
         "20-day breakout (new high)",
-        "RSI 68 (momentum zone)",
-        "ADX 39 (strong trend)",
+        "RSI 67 (momentum zone)",
+        "ADX 33 (strong trend)",
+        "Consistent move (14/20 up days)",
         "Within 5% of 52-week high",
         "Bearish divergence - new high, weaker momentum",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "APOLLOHOSP",
+        "symbol": "TORNTPHARM",
         "direction": "LONG",
-        "entry": 9440.0,
-        "stop_loss": 9075.39,
-        "target1": 10096.29,
-        "target2": 10716.13,
-        "quantity": 2,
-        "risk_per_share": 364.61,
-        "rupees_at_risk": 729.22,
-        "notional": 18880.0,
+        "entry": 5184.5,
+        "stop_loss": 4972.91,
+        "target1": 5565.35,
+        "target2": 5925.05,
+        "quantity": 4,
+        "risk_per_share": 211.59,
+        "rupees_at_risk": 846.34,
+        "notional": 20738.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 137695.0,
-        "pe": 84.2,
-        "roe": 15.4
+        "market_cap": 197202.0,
+        "pe": 101.0,
+        "roe": 27.6
       }
     },
     {
-      "symbol": "LAURUSLABS",
+      "symbol": "LT",
       "direction": "LONG",
-      "score": 65.62222222222222,
-      "sentiment": -0.05555555555555555,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+14.5%)",
-        "RSI 72 (momentum zone)",
-        "ADX 29 (strong trend)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "LAURUSLABS",
-        "direction": "LONG",
-        "entry": 2775.0,
-        "stop_loss": 2636.25,
-        "target1": 3024.75,
-        "target2": 3260.62,
-        "quantity": 7,
-        "risk_per_share": 138.75,
-        "rupees_at_risk": 971.25,
-        "notional": 19425.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 152719.0,
-        "pe": 146.0,
-        "roe": 15.2
-      }
-    },
-    {
-      "symbol": "KFINTECH",
-      "direction": "LONG",
-      "score": 62.63333333333333,
-      "sentiment": 0.16666666666666666,
+      "score": 67.95555555555556,
+      "sentiment": 0.1111111111111111,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
         "20-day breakout (new high)",
         "Volume surge (>1.5x avg)",
         "RSI 67 (momentum zone)",
-        "ADX 35 (strong trend)",
+        "ADX 38 (strong trend)",
+        "Within 5% of 52-week high",
         "Outside upper Bollinger band - overbought",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "KFINTECH",
+        "symbol": "LT",
         "direction": "LONG",
-        "entry": 1016.0,
-        "stop_loss": 965.2,
-        "target1": 1107.44,
-        "target2": 1193.8,
-        "quantity": 19,
-        "risk_per_share": 50.8,
-        "rupees_at_risk": 965.2,
-        "notional": 19304.0,
+        "entry": 4290.0,
+        "stop_loss": 4142.08,
+        "target1": 4556.26,
+        "target2": 4807.74,
+        "quantity": 6,
+        "risk_per_share": 147.92,
+        "rupees_at_risk": 887.55,
+        "notional": 25740.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 17016.0,
-        "pe": 45.6,
-        "roe": 23.3
+        "market_cap": 590268.0,
+        "pe": 37.8,
+        "roe": 14.8
+      }
+    },
+    {
+      "symbol": "ANGELONE",
+      "direction": "LONG",
+      "score": 64.81111111111112,
+      "sentiment": 0.2222222222222222,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "Strong 20d momentum (+12.5%)",
+        "RSI 65 (momentum zone)",
+        "ADX 50 (strong trend)",
+        "Within 5% of 52-week high",
+        "Aligned with market regime",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "ANGELONE",
+        "direction": "LONG",
+        "entry": 393.5,
+        "stop_loss": 373.82,
+        "target1": 428.92,
+        "target2": 462.36,
+        "quantity": 50,
+        "risk_per_share": 19.68,
+        "rupees_at_risk": 983.75,
+        "notional": 19675.0,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 36019.0,
+        "pe": 27.9,
+        "roe": 17.3
       }
     },
     {
       "symbol": "DIVISLAB",
       "direction": "LONG",
-      "score": 60.1,
-      "sentiment": 0.0,
+      "score": 58.855555555555554,
+      "sentiment": 0.1111111111111111,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+12.7%)",
-        "RSI 77 (momentum zone)",
-        "ADX 56 (strong trend)",
+        "Strong 20d momentum (+13.0%)",
+        "RSI 66 (momentum zone)",
+        "ADX 54 (strong trend)",
         "Within 5% of 52-week high",
-        "Overbought RSI 77 - up-move stretched",
+        "Bearish divergence - new high, weaker momentum",
         "Aligned with market regime",
         "Top relative strength (universe)"
       ],
       "plan": {
         "symbol": "DIVISLAB",
         "direction": "LONG",
-        "entry": 12895.0,
-        "stop_loss": 12266.47,
-        "target1": 14026.36,
-        "target2": 15094.87,
+        "entry": 12602.0,
+        "stop_loss": 11971.9,
+        "target1": 13736.18,
+        "target2": 14807.35,
         "quantity": 1,
-        "risk_per_share": 628.53,
-        "rupees_at_risk": 628.53,
-        "notional": 12895.0,
+        "risk_per_share": 630.1,
+        "rupees_at_risk": 630.1,
+        "notional": 12602.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 342985.0,
-        "pe": 99.7,
+        "market_cap": 334544.0,
+        "pe": 97.3,
         "roe": 16.8
+      }
+    },
+    {
+      "symbol": "VEDL",
+      "direction": "SHORT",
+      "score": 54.611111111111114,
+      "sentiment": 0.2777777777777778,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-11.1%)",
+        "20-day breakdown (new low)",
+        "Volume surge (>1.5x avg)",
+        "RSI 34 (weak)",
+        "Consistent weakness (13/20 down days)",
+        "Within 5% of 52-week low",
+        "Outside lower Bollinger band - oversold",
+        "Counter-trend vs market (needs extra conviction; -25 score)"
+      ],
+      "plan": {
+        "symbol": "VEDL",
+        "direction": "SHORT",
+        "entry": 226.78,
+        "stop_loss": 238.12,
+        "target1": 206.37,
+        "target2": 187.09,
+        "quantity": 88,
+        "risk_per_share": 11.34,
+        "rupees_at_risk": 997.83,
+        "notional": 19956.64,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 88680.0,
+        "pe": 43.2,
+        "roe": 17.3
       }
     },
     {
@@ -286,8 +258,8 @@
       "sentiment": 0.4444444444444444,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 70 (momentum zone)",
-        "ADX 39 (strong trend)",
+        "RSI 67 (momentum zone)",
+        "ADX 42 (strong trend)",
         "Consistent move (14/20 up days)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
@@ -295,54 +267,88 @@
       "plan": {
         "symbol": "CIPLA",
         "direction": "LONG",
-        "entry": 1508.5,
-        "stop_loss": 1449.38,
-        "target1": 1614.91,
-        "target2": 1715.42,
+        "entry": 1508.4,
+        "stop_loss": 1448.99,
+        "target1": 1615.34,
+        "target2": 1716.34,
         "quantity": 16,
-        "risk_per_share": 59.12,
-        "rupees_at_risk": 945.9,
-        "notional": 24136.0,
+        "risk_per_share": 59.41,
+        "rupees_at_risk": 950.59,
+        "notional": 24134.4,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 123042.0,
-        "pe": 43.1,
+        "market_cap": 121862.0,
+        "pe": 42.7,
         "roe": 10.4
       }
     },
     {
-      "symbol": "TORNTPHARM",
+      "symbol": "EICHERMOT",
       "direction": "LONG",
-      "score": 53.111111111111114,
-      "sentiment": 0.2222222222222222,
+      "score": 52.833333333333336,
+      "sentiment": 0.16666666666666666,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 62 (momentum zone)",
-        "ADX 31 (strong trend)",
+        "RSI 69 (momentum zone)",
+        "ADX 43 (strong trend)",
         "Consistent move (13/20 up days)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "TORNTPHARM",
+        "symbol": "EICHERMOT",
         "direction": "LONG",
-        "entry": 5093.0,
-        "stop_loss": 4885.48,
-        "target1": 5466.54,
-        "target2": 5819.32,
-        "quantity": 4,
-        "risk_per_share": 207.52,
-        "rupees_at_risk": 830.08,
-        "notional": 20372.0,
+        "entry": 8430.0,
+        "stop_loss": 8064.12,
+        "target1": 9088.59,
+        "target2": 9710.58,
+        "quantity": 2,
+        "risk_per_share": 365.88,
+        "rupees_at_risk": 731.76,
+        "notional": 16860.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 194235.0,
-        "pe": 99.7,
-        "roe": 27.6
+        "market_cap": 231444.0,
+        "pe": 42.8,
+        "roe": 25.2
+      }
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "direction": "LONG",
+      "score": 50.922222222222224,
+      "sentiment": -0.05555555555555555,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "Strong 20d momentum (+13.9%)",
+        "RSI 58 (momentum zone)",
+        "ADX 30 (strong trend)",
+        "Bearish divergence - new high, weaker momentum",
+        "Aligned with market regime",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "LAURUSLABS",
+        "direction": "LONG",
+        "entry": 2662.0,
+        "stop_loss": 2528.9,
+        "target1": 2901.58,
+        "target2": 3127.85,
+        "quantity": 7,
+        "risk_per_share": 133.1,
+        "rupees_at_risk": 931.7,
+        "notional": 18634.0,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 143831.0,
+        "pe": 138.0,
+        "roe": 15.2
       }
     }
   ]
