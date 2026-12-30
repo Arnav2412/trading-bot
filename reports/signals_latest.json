@@ -1,18 +1,58 @@
 {
-  "generated_at": "2026-12-29T18:27:36.868093+05:30",
+  "generated_at": "2026-12-30T17:39:37.402269+05:30",
   "disclaimer": "EDUCATIONAL DECISION-SUPPORT ONLY - NOT FINANCIAL ADVICE. Signals are generated from delayed/free data and can be wrong. You are responsible for every trade. Never risk money you can't afford to lose.",
   "signals": [
     {
+      "symbol": "SUNPHARMA",
+      "direction": "LONG",
+      "score": 94.83333333333333,
+      "sentiment": 0.16666666666666666,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "Strong 20d momentum (+15.3%)",
+        "20-day breakout (new high)",
+        "Volume surge (>1.5x avg)",
+        "RSI 76 (momentum zone)",
+        "ADX 50 (strong trend)",
+        "Consistent move (13/20 up days)",
+        "Within 5% of 52-week high",
+        "Overbought RSI 76 - up-move stretched",
+        "Price 3.2 ATR above its mean - extended",
+        "Aligned with market regime",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "SUNPHARMA",
+        "direction": "LONG",
+        "entry": 2206.2,
+        "stop_loss": 2117.8,
+        "target1": 2365.33,
+        "target2": 2515.61,
+        "quantity": 11,
+        "risk_per_share": 88.4,
+        "rupees_at_risk": 972.44,
+        "notional": 24268.2,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 529341.0,
+        "pe": 152.0,
+        "roe": 12.7
+      }
+    },
+    {
       "symbol": "DIVISLAB",
       "direction": "LONG",
-      "score": 69.37777777777777,
-      "sentiment": 0.05555555555555555,
+      "score": 76.6,
+      "sentiment": 0.0,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
         "20-day breakout (new high)",
         "Volume surge (>1.5x avg)",
         "RSI 74 (momentum zone)",
         "ADX 44 (strong trend)",
+        "Consistent move (13/20 up days)",
         "Within 5% of 52-week high",
         "Outside upper Bollinger band - overbought",
         "Aligned with market regime"
@@ -20,104 +60,65 @@
       "plan": {
         "symbol": "DIVISLAB",
         "direction": "LONG",
-        "entry": 13253.0,
-        "stop_loss": 12660.61,
-        "target1": 14319.3,
-        "target2": 15326.36,
+        "entry": 13290.0,
+        "stop_loss": 12685.07,
+        "target1": 14378.88,
+        "target2": 15407.27,
         "quantity": 1,
-        "risk_per_share": 592.39,
-        "rupees_at_risk": 592.39,
-        "notional": 13253.0,
+        "risk_per_share": 604.93,
+        "rupees_at_risk": 604.93,
+        "notional": 13290.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 351826.0,
-        "pe": 102.0,
+        "market_cap": 352808.0,
+        "pe": 103.0,
         "roe": 16.8
       }
     },
     {
-      "symbol": "COLPAL",
-      "direction": "SHORT",
-      "score": 64.6,
-      "sentiment": 0.0,
-      "reasons": [
-        "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-12.4%)",
-        "20-day breakdown (new low)",
-        "Volume surge (>1.5x avg)",
-        "RSI 33 (weak)",
-        "Consistent weakness (14/20 down days)",
-        "Within 5% of 52-week low",
-        "Counter-trend vs market (needs extra conviction; -25 score)",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "COLPAL",
-        "direction": "SHORT",
-        "entry": 1593.8,
-        "stop_loss": 1672.58,
-        "target1": 1452.0,
-        "target2": 1318.09,
-        "quantity": 12,
-        "risk_per_share": 78.78,
-        "rupees_at_risk": 945.3,
-        "notional": 19125.6,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 43349.0,
-        "pe": 31.4,
-        "roe": 82.7
-      }
-    },
-    {
-      "symbol": "ZYDUSLIFE",
+      "symbol": "SONACOMS",
       "direction": "LONG",
-      "score": 63.58888888888889,
+      "score": 68.88888888888889,
       "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+11.1%)",
-        "RSI 62 (momentum zone)",
-        "ADX 27 (strong trend)",
+        "20-day breakout (new high)",
+        "Volume surge (>1.5x avg)",
+        "RSI 69 (momentum zone)",
+        "ADX 28 (strong trend)",
         "Within 5% of 52-week high",
-        "Aligned with market regime",
-        "Top relative strength (universe)"
+        "Outside upper Bollinger band - overbought",
+        "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "ZYDUSLIFE",
+        "symbol": "SONACOMS",
         "direction": "LONG",
-        "entry": 1307.9,
-        "stop_loss": 1245.12,
-        "target1": 1420.9,
-        "target2": 1527.62,
-        "quantity": 15,
-        "risk_per_share": 62.78,
-        "rupees_at_risk": 941.67,
-        "notional": 19618.5,
+        "entry": 1034.0,
+        "stop_loss": 982.3,
+        "target1": 1127.06,
+        "target2": 1214.95,
+        "quantity": 19,
+        "risk_per_share": 51.7,
+        "rupees_at_risk": 982.3,
+        "notional": 19646.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
-      "fundamentals": {
-        "market_cap": 130464.0,
-        "pe": 40.7,
-        "roe": 16.5
-      }
+      "fundamentals": {}
     },
     {
       "symbol": "TIINDIA",
       "direction": "SHORT",
-      "score": 58.022222222222226,
+      "score": 64.72222222222223,
       "sentiment": 0.05555555555555555,
       "reasons": [
         "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-13.9%)",
-        "Volume surge (>1.5x avg)",
-        "RSI 34 (weak)",
-        "ADX 28 (strong trend)",
+        "Strong 20d down-momentum (-14.6%)",
+        "20-day breakdown (new low)",
+        "RSI 29 (weak)",
+        "ADX 29 (strong trend)",
         "Consistent weakness (15/20 down days)",
         "Within 5% of 52-week low",
         "Counter-trend vs market (needs extra conviction; -25 score)",
@@ -126,227 +127,223 @@
       "plan": {
         "symbol": "TIINDIA",
         "direction": "SHORT",
-        "entry": 2021.0,
-        "stop_loss": 2122.05,
-        "target1": 1839.11,
-        "target2": 1667.33,
-        "quantity": 9,
-        "risk_per_share": 101.05,
-        "rupees_at_risk": 909.45,
-        "notional": 18189.0,
+        "entry": 1961.0,
+        "stop_loss": 2059.05,
+        "target1": 1784.51,
+        "target2": 1617.83,
+        "quantity": 10,
+        "risk_per_share": 98.05,
+        "rupees_at_risk": 980.5,
+        "notional": 19610.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 39121.0,
-        "pe": 46.8,
+        "market_cap": 37960.0,
+        "pe": 45.4,
         "roe": 15.1
       }
     },
     {
-      "symbol": "LAURUSLABS",
-      "direction": "LONG",
-      "score": 57.53333333333334,
-      "sentiment": 0.16666666666666666,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+11.6%)",
-        "RSI 64 (momentum zone)",
-        "ADX 28 (strong trend)",
-        "Within 5% of 52-week high",
-        "Bearish divergence - new high, weaker momentum",
-        "Aligned with market regime",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "LAURUSLABS",
-        "direction": "LONG",
-        "entry": 2871.7,
-        "stop_loss": 2728.11,
-        "target1": 3130.15,
-        "target2": 3374.25,
-        "quantity": 6,
-        "risk_per_share": 143.58,
-        "rupees_at_risk": 861.51,
-        "notional": 17230.2,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 155161.0,
-        "pe": 148.0,
-        "roe": 15.2
-      }
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "direction": "LONG",
-      "score": 55.833333333333336,
-      "sentiment": 0.16666666666666666,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+10.0%)",
-        "RSI 73 (momentum zone)",
-        "ADX 49 (strong trend)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "SUNPHARMA",
-        "direction": "LONG",
-        "entry": 2167.5,
-        "stop_loss": 2083.13,
-        "target1": 2319.37,
-        "target2": 2462.81,
-        "quantity": 11,
-        "risk_per_share": 84.37,
-        "rupees_at_risk": 928.1,
-        "notional": 23842.5,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 520056.0,
-        "pe": 149.0,
-        "roe": 12.7
-      }
-    },
-    {
-      "symbol": "TORNTPHARM",
-      "direction": "LONG",
-      "score": 55.111111111111114,
-      "sentiment": 0.2222222222222222,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "Volume surge (>1.5x avg)",
-        "RSI 58 (momentum zone)",
-        "ADX 37 (strong trend)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "TORNTPHARM",
-        "direction": "LONG",
-        "entry": 5150.0,
-        "stop_loss": 4923.89,
-        "target1": 5557.0,
-        "target2": 5941.39,
-        "quantity": 4,
-        "risk_per_share": 226.11,
-        "rupees_at_risk": 904.45,
-        "notional": 20600.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 195889.0,
-        "pe": 101.0,
-        "roe": 27.6
-      }
-    },
-    {
-      "symbol": "ASHOKLEY",
+      "symbol": "CHAMBLFERT",
       "direction": "SHORT",
-      "score": 55.06666666666668,
-      "sentiment": 0.16666666666666666,
+      "score": 62.099999999999994,
+      "sentiment": 0.0,
       "reasons": [
         "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-11.8%)",
+        "Strong 20d down-momentum (-13.0%)",
         "20-day breakdown (new low)",
-        "RSI 25 (weak)",
-        "ADX 37 (strong trend)",
-        "Consistent weakness (15/20 down days)",
+        "Volume surge (>1.5x avg)",
+        "RSI 22 (weak)",
+        "ADX 30 (strong trend)",
+        "Consistent weakness (13/20 down days)",
         "Within 5% of 52-week low",
+        "Oversold RSI 22 - down-move stretched",
         "Price 3.2 ATR below its mean - extended",
         "Outside lower Bollinger band - oversold",
         "Counter-trend vs market (needs extra conviction; -25 score)",
         "Top relative strength (universe)"
       ],
       "plan": {
-        "symbol": "ASHOKLEY",
+        "symbol": "CHAMBLFERT",
         "direction": "SHORT",
-        "entry": 134.25,
-        "stop_loss": 140.96,
-        "target1": 122.17,
-        "target2": 110.76,
-        "quantity": 148,
-        "risk_per_share": 6.71,
-        "rupees_at_risk": 993.45,
-        "notional": 19869.0,
+        "entry": 315.8,
+        "stop_loss": 331.59,
+        "target1": 287.38,
+        "target2": 260.53,
+        "quantity": 63,
+        "risk_per_share": 15.79,
+        "rupees_at_risk": 994.77,
+        "notional": 19895.4,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
-      "fundamentals": {
-        "market_cap": 78856.0,
-        "pe": 20.2,
-        "roe": 30.2
-      }
+      "fundamentals": {}
     },
     {
-      "symbol": "ABB",
-      "direction": "LONG",
-      "score": 48.166666666666664,
-      "sentiment": 0.8333333333333334,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "RSI 66 (momentum zone)",
-        "ADX 25 (strong trend)",
-        "Within 5% of 52-week high",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "ABB",
-        "direction": "LONG",
-        "entry": 7633.0,
-        "stop_loss": 7291.46,
-        "target1": 8247.77,
-        "target2": 8828.39,
-        "quantity": 2,
-        "risk_per_share": 341.54,
-        "rupees_at_risk": 683.08,
-        "notional": 15266.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 161750.0,
-        "pe": 103.0,
-        "roe": 22.4
-      }
-    },
-    {
-      "symbol": "SUPREMEIND",
+      "symbol": "RAILTEL",
       "direction": "SHORT",
-      "score": 47.54444444444444,
-      "sentiment": 0.1111111111111111,
+      "score": 60.400000000000006,
+      "sentiment": 0.5,
       "reasons": [
         "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-13.7%)",
-        "RSI 33 (weak)",
-        "ADX 33 (strong trend)",
-        "Consistent weakness (16/20 down days)",
+        "Strong 20d down-momentum (-15.4%)",
+        "20-day breakdown (new low)",
+        "Volume surge (>1.5x avg)",
+        "RSI 26 (weak)",
+        "Consistent weakness (13/20 down days)",
         "Within 5% of 52-week low",
+        "Outside lower Bollinger band - oversold",
         "Counter-trend vs market (needs extra conviction; -25 score)",
         "Top relative strength (universe)"
       ],
       "plan": {
-        "symbol": "SUPREMEIND",
+        "symbol": "RAILTEL",
         "direction": "SHORT",
-        "entry": 2888.6,
-        "stop_loss": 3033.03,
-        "target1": 2628.63,
-        "target2": 2383.1,
-        "quantity": 6,
-        "risk_per_share": 144.43,
-        "rupees_at_risk": 866.58,
-        "notional": 17331.6,
+        "entry": 208.51,
+        "stop_loss": 218.94,
+        "target1": 189.74,
+        "target2": 172.02,
+        "quantity": 95,
+        "risk_per_share": 10.43,
+        "rupees_at_risk": 990.42,
+        "notional": 19808.45,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {}
+    },
+    {
+      "symbol": "CYIENT",
+      "direction": "LONG",
+      "score": 59.94444444444444,
+      "sentiment": 0.3888888888888889,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "Strong 20d momentum (+14.6%)",
+        "RSI 56 (momentum zone)",
+        "ADX 40 (strong trend)",
+        "Aligned with market regime",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "CYIENT",
+        "direction": "LONG",
+        "entry": 1420.2,
+        "stop_loss": 1349.19,
+        "target1": 1548.02,
+        "target2": 1668.73,
+        "quantity": 14,
+        "risk_per_share": 71.01,
+        "rupees_at_risk": 994.14,
+        "notional": 19882.8,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {}
+    },
+    {
+      "symbol": "DABUR",
+      "direction": "SHORT",
+      "score": 59.377777777777766,
+      "sentiment": 0.4444444444444444,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-12.6%)",
+        "20-day breakdown (new low)",
+        "RSI 33 (weak)",
+        "ADX 26 (strong trend)",
+        "Consistent weakness (16/20 down days)",
+        "Within 5% of 52-week low",
+        "Outside lower Bollinger band - oversold",
+        "Counter-trend vs market (needs extra conviction; -25 score)",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "DABUR",
+        "direction": "SHORT",
+        "entry": 365.0,
+        "stop_loss": 383.25,
+        "target1": 332.15,
+        "target2": 301.12,
+        "quantity": 54,
+        "risk_per_share": 18.25,
+        "rupees_at_risk": 985.5,
+        "notional": 19710.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 36693.0,
-        "pe": 35.7,
-        "roe": 17.1
+        "market_cap": 64753.0,
+        "pe": 40.8,
+        "roe": 20.0
+      }
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "direction": "SHORT",
+      "score": 56.93333333333332,
+      "sentiment": -0.16666666666666666,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-11.3%)",
+        "20-day breakdown (new low)",
+        "Volume surge (>1.5x avg)",
+        "RSI 33 (weak)",
+        "ADX 31 (strong trend)",
+        "Within 5% of 52-week low",
+        "Outside lower Bollinger band - oversold",
+        "Counter-trend vs market (needs extra conviction; -25 score)"
+      ],
+      "plan": {
+        "symbol": "MANAPPURAM",
+        "direction": "SHORT",
+        "entry": 235.1,
+        "stop_loss": 246.86,
+        "target1": 213.94,
+        "target2": 193.96,
+        "quantity": 85,
+        "risk_per_share": 11.76,
+        "rupees_at_risk": 999.18,
+        "notional": 19983.5,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {}
+    },
+    {
+      "symbol": "VEDL",
+      "direction": "SHORT",
+      "score": 56.24444444444444,
+      "sentiment": 0.1111111111111111,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-10.7%)",
+        "20-day breakdown (new low)",
+        "Volume surge (>1.5x avg)",
+        "RSI 30 (weak)",
+        "Consistent weakness (13/20 down days)",
+        "Within 5% of 52-week low",
+        "Counter-trend vs market (needs extra conviction; -25 score)"
+      ],
+      "plan": {
+        "symbol": "VEDL",
+        "direction": "SHORT",
+        "entry": 217.39,
+        "stop_loss": 228.26,
+        "target1": 197.82,
+        "target2": 179.35,
+        "quantity": 92,
+        "risk_per_share": 10.87,
+        "rupees_at_risk": 999.99,
+        "notional": 19999.88,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 85008.0,
+        "pe": 41.4,
+        "roe": 17.3
       }
     }
   ]
