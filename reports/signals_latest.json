@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T18:08:46.854977+05:30",
+  "generated_at": "2027-01-01T18:35:31.452739+05:30",
   "disclaimer": "EDUCATIONAL DECISION-SUPPORT ONLY - NOT FINANCIAL ADVICE. Signals are generated from delayed/free data and can be wrong. You are responsible for every trade. Never risk money you can't afford to lose.",
   "signals": [
     {
       "symbol": "SUNPHARMA",
       "direction": "LONG",
-      "score": 73.11111111111111,
-      "sentiment": 0.2222222222222222,
+      "score": 72.63333333333333,
+      "sentiment": 0.16666666666666666,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+12.7%)",
+        "Strong 20d momentum (+12.5%)",
         "RSI 63 (momentum zone)",
         "ADX 50 (strong trend)",
         "Consistent move (13/20 up days)",
@@ -20,205 +20,68 @@
       "plan": {
         "symbol": "SUNPHARMA",
         "direction": "LONG",
-        "entry": 2136.0,
-        "stop_loss": 2040.03,
-        "target1": 2308.75,
-        "target2": 2471.91,
+        "entry": 2139.0,
+        "stop_loss": 2044.87,
+        "target1": 2308.44,
+        "target2": 2468.47,
         "quantity": 10,
-        "risk_per_share": 95.97,
-        "rupees_at_risk": 959.75,
-        "notional": 21360.0,
+        "risk_per_share": 94.13,
+        "rupees_at_risk": 941.34,
+        "notional": 21390.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 512498.0,
+        "market_cap": 513218.0,
         "pe": 147.0,
         "roe": 12.7
       }
     },
     {
-      "symbol": "SONACOMS",
+      "symbol": "EICHERMOT",
       "direction": "LONG",
-      "score": 71.28888888888889,
+      "score": 66.38888888888889,
       "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "Strong 20d momentum (+10.1%)",
         "20-day breakout (new high)",
-        "RSI 69 (momentum zone)",
-        "ADX 29 (strong trend)",
+        "Volume surge (>1.5x avg)",
+        "RSI 74 (momentum zone)",
+        "ADX 38 (strong trend)",
         "Within 5% of 52-week high",
         "Outside upper Bollinger band - overbought",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "SONACOMS",
+        "symbol": "EICHERMOT",
         "direction": "LONG",
-        "entry": 1034.0,
-        "stop_loss": 982.3,
-        "target1": 1127.06,
-        "target2": 1214.95,
-        "quantity": 19,
-        "risk_per_share": 51.7,
-        "rupees_at_risk": 982.3,
-        "notional": 19646.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {}
-    },
-    {
-      "symbol": "ASTRAL",
-      "direction": "SHORT",
-      "score": 59.91111111111111,
-      "sentiment": 0.2777777777777778,
-      "reasons": [
-        "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-12.0%)",
-        "20-day breakdown (new low)",
-        "Volume surge (>1.5x avg)",
-        "RSI 21 (weak)",
-        "ADX 25 (strong trend)",
-        "Consistent weakness (14/20 down days)",
-        "Within 5% of 52-week low",
-        "Oversold RSI 21 - down-move stretched",
-        "Counter-trend vs market (needs extra conviction; -25 score)"
-      ],
-      "plan": {
-        "symbol": "ASTRAL",
-        "direction": "SHORT",
-        "entry": 1105.0,
-        "stop_loss": 1160.25,
-        "target1": 1005.55,
-        "target2": 911.62,
-        "quantity": 18,
-        "risk_per_share": 55.25,
-        "rupees_at_risk": 994.5,
-        "notional": 19890.0,
+        "entry": 8846.0,
+        "stop_loss": 8466.26,
+        "target1": 9529.53,
+        "target2": 10175.09,
+        "quantity": 2,
+        "risk_per_share": 379.74,
+        "rupees_at_risk": 759.48,
+        "notional": 17692.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 29686.0,
-        "pe": 44.5,
-        "roe": 15.7
-      }
-    },
-    {
-      "symbol": "FINCABLES",
-      "direction": "SHORT",
-      "score": 55.611111111111114,
-      "sentiment": 0.2777777777777778,
-      "reasons": [
-        "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-20.7%)",
-        "Volume surge (>1.5x avg)",
-        "RSI 28 (weak)",
-        "ADX 25 (strong trend)",
-        "Consistent weakness (14/20 down days)",
-        "Counter-trend vs market (needs extra conviction; -25 score)",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "FINCABLES",
-        "direction": "SHORT",
-        "entry": 969.6,
-        "stop_loss": 1018.08,
-        "target1": 882.34,
-        "target2": 799.92,
-        "quantity": 20,
-        "risk_per_share": 48.48,
-        "rupees_at_risk": 969.6,
-        "notional": 19392.0,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 14829.0,
-        "pe": 18.4,
-        "roe": 12.8
-      }
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "direction": "SHORT",
-      "score": 55.46666666666667,
-      "sentiment": 0.16666666666666666,
-      "reasons": [
-        "Stacked downtrend (20<50<100 EMA)",
-        "Strong 20d down-momentum (-12.1%)",
-        "Volume surge (>1.5x avg)",
-        "RSI 29 (weak)",
-        "ADX 41 (strong trend)",
-        "Consistent weakness (15/20 down days)",
-        "Within 5% of 52-week low",
-        "Counter-trend vs market (needs extra conviction; -25 score)",
-        "Top relative strength (universe)"
-      ],
-      "plan": {
-        "symbol": "ASHOKLEY",
-        "direction": "SHORT",
-        "entry": 133.44,
-        "stop_loss": 140.11,
-        "target1": 121.43,
-        "target2": 110.09,
-        "quantity": 149,
-        "risk_per_share": 6.67,
-        "rupees_at_risk": 994.13,
-        "notional": 19882.56,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 78381.0,
-        "pe": 20.0,
-        "roe": 30.2
-      }
-    },
-    {
-      "symbol": "ICICIGI",
-      "direction": "LONG",
-      "score": 51.82222222222222,
-      "sentiment": -0.05555555555555555,
-      "reasons": [
-        "Stacked uptrend (20>50>100 EMA)",
-        "20-day breakout (new high)",
-        "Volume surge (>1.5x avg)",
-        "RSI 62 (momentum zone)",
-        "Outside upper Bollinger band - overbought",
-        "Aligned with market regime"
-      ],
-      "plan": {
-        "symbol": "ICICIGI",
-        "direction": "LONG",
-        "entry": 1733.3,
-        "stop_loss": 1658.12,
-        "target1": 1868.63,
-        "target2": 1996.44,
-        "quantity": 13,
-        "risk_per_share": 75.18,
-        "rupees_at_risk": 977.36,
-        "notional": 22532.9,
-        "rr_t1": 1.8,
-        "rr_t2": 3.5
-      },
-      "fundamentals": {
-        "market_cap": 86640.0,
-        "pe": 33.9,
-        "roe": 16.6
+        "market_cap": 242865.0,
+        "pe": 45.0,
+        "roe": 25.2
       }
     },
     {
       "symbol": "TIINDIA",
       "direction": "SHORT",
-      "score": 46.58888888888889,
+      "score": 46.48888888888888,
       "sentiment": 0.2222222222222222,
       "reasons": [
         "Stacked downtrend (20<50<100 EMA)",
         "Strong 20d down-momentum (-13.3%)",
-        "RSI 29 (weak)",
-        "ADX 31 (strong trend)",
+        "RSI 31 (weak)",
+        "ADX 33 (strong trend)",
         "Consistent weakness (14/20 down days)",
         "Within 5% of 52-week low",
         "Counter-trend vs market (needs extra conviction; -25 score)",
@@ -227,63 +90,129 @@
       "plan": {
         "symbol": "TIINDIA",
         "direction": "SHORT",
-        "entry": 1961.3,
-        "stop_loss": 2059.37,
-        "target1": 1784.78,
-        "target2": 1618.07,
+        "entry": 1969.7,
+        "stop_loss": 2068.18,
+        "target1": 1792.43,
+        "target2": 1625.0,
         "quantity": 10,
-        "risk_per_share": 98.07,
-        "rupees_at_risk": 980.65,
-        "notional": 19613.0,
+        "risk_per_share": 98.48,
+        "rupees_at_risk": 984.85,
+        "notional": 19697.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 37965.0,
-        "pe": 45.4,
+        "market_cap": 38128.0,
+        "pe": 45.6,
         "roe": 15.1
       }
     },
     {
-      "symbol": "EICHERMOT",
+      "symbol": "AXISBANK",
+      "direction": "LONG",
+      "score": 45.666666666666664,
+      "sentiment": 0.3333333333333333,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "RSI 57 (momentum zone)",
+        "ADX 30 (strong trend)",
+        "Within 5% of 52-week high",
+        "Aligned with market regime"
+      ],
+      "plan": {
+        "symbol": "AXISBANK",
+        "direction": "LONG",
+        "entry": 1423.2,
+        "stop_loss": 1368.16,
+        "target1": 1522.27,
+        "target2": 1615.84,
+        "quantity": 18,
+        "risk_per_share": 55.04,
+        "rupees_at_risk": 990.73,
+        "notional": 25617.6,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 443542.0,
+        "pe": 16.0,
+        "roe": 12.7
+      }
+    },
+    {
+      "symbol": "FINCABLES",
+      "direction": "SHORT",
+      "score": 45.41111111111111,
+      "sentiment": 0.2777777777777778,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-19.8%)",
+        "RSI 28 (weak)",
+        "ADX 27 (strong trend)",
+        "Consistent weakness (14/20 down days)",
+        "Counter-trend vs market (needs extra conviction; -25 score)",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "FINCABLES",
+        "direction": "SHORT",
+        "entry": 969.1,
+        "stop_loss": 1017.55,
+        "target1": 881.88,
+        "target2": 799.51,
+        "quantity": 20,
+        "risk_per_share": 48.45,
+        "rupees_at_risk": 969.1,
+        "notional": 19382.0,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 14821.0,
+        "pe": 18.4,
+        "roe": 12.8
+      }
+    },
+    {
+      "symbol": "INDHOTEL",
       "direction": "LONG",
       "score": 45.388888888888886,
       "sentiment": 0.2777777777777778,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 64 (momentum zone)",
-        "ADX 38 (strong trend)",
+        "RSI 55 (momentum zone)",
+        "ADX 28 (strong trend)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "EICHERMOT",
+        "symbol": "INDHOTEL",
         "direction": "LONG",
-        "entry": 8485.5,
-        "stop_loss": 8147.93,
-        "target1": 9093.12,
-        "target2": 9666.98,
-        "quantity": 2,
-        "risk_per_share": 337.57,
-        "rupees_at_risk": 675.13,
-        "notional": 16971.0,
+        "entry": 911.0,
+        "stop_loss": 865.45,
+        "target1": 992.99,
+        "target2": 1070.42,
+        "quantity": 21,
+        "risk_per_share": 45.55,
+        "rupees_at_risk": 956.55,
+        "notional": 19131.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 232967.0,
-        "pe": 43.1,
-        "roe": 25.2
+        "market_cap": 129675.0,
+        "pe": 69.2,
+        "roe": 13.9
       }
     },
     {
       "symbol": "TORNTPHARM",
       "direction": "LONG",
-      "score": 45.388888888888886,
-      "sentiment": 0.2777777777777778,
+      "score": 45.111111111111114,
+      "sentiment": 0.2222222222222222,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 60 (momentum zone)",
+        "RSI 55 (momentum zone)",
         "ADX 38 (strong trend)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
@@ -291,53 +220,119 @@
       "plan": {
         "symbol": "TORNTPHARM",
         "direction": "LONG",
-        "entry": 5185.0,
-        "stop_loss": 4958.76,
-        "target1": 5592.23,
-        "target2": 5976.84,
+        "entry": 5130.0,
+        "stop_loss": 4907.06,
+        "target1": 5531.29,
+        "target2": 5910.28,
         "quantity": 4,
-        "risk_per_share": 226.24,
-        "rupees_at_risk": 904.96,
-        "notional": 20740.0,
+        "risk_per_share": 222.94,
+        "rupees_at_risk": 891.75,
+        "notional": 20520.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 197221.0,
-        "pe": 101.0,
+        "market_cap": 195129.0,
+        "pe": 100.0,
         "roe": 27.6
       }
     },
     {
-      "symbol": "INDHOTEL",
+      "symbol": "APOLLOHOSP",
       "direction": "LONG",
-      "score": 45.111111111111114,
-      "sentiment": 0.2222222222222222,
+      "score": 44.833333333333336,
+      "sentiment": 0.16666666666666666,
       "reasons": [
         "Stacked uptrend (20>50>100 EMA)",
-        "RSI 61 (momentum zone)",
-        "ADX 29 (strong trend)",
+        "RSI 65 (momentum zone)",
+        "ADX 38 (strong trend)",
         "Within 5% of 52-week high",
         "Aligned with market regime"
       ],
       "plan": {
-        "symbol": "INDHOTEL",
+        "symbol": "APOLLOHOSP",
         "direction": "LONG",
-        "entry": 925.3,
-        "stop_loss": 879.03,
-        "target1": 1008.58,
-        "target2": 1087.23,
-        "quantity": 21,
-        "risk_per_share": 46.26,
-        "rupees_at_risk": 971.56,
-        "notional": 19431.3,
+        "entry": 9628.5,
+        "stop_loss": 9272.56,
+        "target1": 10269.19,
+        "target2": 10874.28,
+        "quantity": 2,
+        "risk_per_share": 355.94,
+        "rupees_at_risk": 711.87,
+        "notional": 19257.0,
         "rr_t1": 1.8,
         "rr_t2": 3.5
       },
       "fundamentals": {
-        "market_cap": 131710.0,
-        "pe": 70.3,
-        "roe": 13.9
+        "market_cap": 138443.0,
+        "pe": 84.6,
+        "roe": 15.4
+      }
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "direction": "LONG",
+      "score": 44.833333333333336,
+      "sentiment": 0.16666666666666666,
+      "reasons": [
+        "Stacked uptrend (20>50>100 EMA)",
+        "RSI 56 (momentum zone)",
+        "ADX 40 (strong trend)",
+        "Within 5% of 52-week high",
+        "Aligned with market regime"
+      ],
+      "plan": {
+        "symbol": "KOTAKBANK",
+        "direction": "LONG",
+        "entry": 519.1,
+        "stop_loss": 496.71,
+        "target1": 559.41,
+        "target2": 597.47,
+        "quantity": 44,
+        "risk_per_share": 22.39,
+        "rupees_at_risk": 985.25,
+        "notional": 22840.4,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 516514.0,
+        "pe": 32.7,
+        "roe": 11.7
+      }
+    },
+    {
+      "symbol": "KAJARIACER",
+      "direction": "SHORT",
+      "score": 39.84444444444444,
+      "sentiment": 0.1111111111111111,
+      "reasons": [
+        "Stacked downtrend (20<50<100 EMA)",
+        "Strong 20d down-momentum (-14.0%)",
+        "RSI 28 (weak)",
+        "ADX 30 (strong trend)",
+        "Consistent weakness (15/20 down days)",
+        "Counter-trend vs market (needs extra conviction; -25 score)",
+        "Top relative strength (universe)"
+      ],
+      "plan": {
+        "symbol": "KAJARIACER",
+        "direction": "SHORT",
+        "entry": 1074.7,
+        "stop_loss": 1128.43,
+        "target1": 977.98,
+        "target2": 886.63,
+        "quantity": 18,
+        "risk_per_share": 53.73,
+        "rupees_at_risk": 967.23,
+        "notional": 19344.6,
+        "rr_t1": 1.8,
+        "rr_t2": 3.5
+      },
+      "fundamentals": {
+        "market_cap": 16888.0,
+        "pe": 29.2,
+        "roe": 17.2
       }
     }
   ]
